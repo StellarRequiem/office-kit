@@ -1,0 +1,35 @@
+[project]
+name = "office-kit"
+version = "0.1.0"
+description = "Produce professional, verifiable Excel + PowerPoint files programmatically."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+authors = [{ name = "StellarRequiem" }]
+keywords = ["excel", "powerpoint", "openpyxl", "python-pptx", "xlsx", "pptx", "reporting", "automation"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = ["openpyxl>=3.1", "python-pptx>=1.0", "Pillow>=10"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "pandas>=2.0"]
+
+[project.urls]
+Homepage = "https://github.com/StellarRequiem/office-kit"
+Repository = "https://github.com/StellarRequiem/office-kit"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["office_kit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
